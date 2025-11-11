@@ -1,2 +1,3 @@
 # eventoq
-alsñkfjñasldkfj
+
+Event queue management system.
